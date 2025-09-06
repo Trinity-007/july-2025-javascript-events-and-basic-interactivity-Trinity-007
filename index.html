@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 6 - Interactive Web Pages with JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Web Page</h1>
+
+  <!-- Part 1: Event Handling -->
+  <section>
+    <h2> Part 1: Event Handling</h2>
+    <button id="clickBtn">Click Me!</button>
+    <p id="clickMessage"></p>
+  </section>
+
+  <!-- Part 2: Interactive Elements -->
+  <section>
+    <h2> Part 2: Interactive Elements</h2>
+    <button id="toggleMode">Toggle Light/Dark Mode</button>
+
+    <div class="counter">
+      <button id="decrease">-</button>
+      <span id="count">0</span>
+      <button id="increase">+</button>
+    </div>
+
+    <details>
+      <summary>FAQ: What is this project about?</summary>
+      <p>This project demonstrates JavaScript interactivity using DOM events, interactive elements, and form validation.</p>
+    </details>
+  </section>
+
+  <!-- Part 3: Form Validation -->
+  <section>
+    <h2> Part 3: Form Validation</h2>
+    <form id="myForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+      <small id="nameError" class="error"></small>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+      <small id="emailError" class="error"></small>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" required>
+      <small id="passwordError" class="error"></small>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formSuccess" class="success"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
